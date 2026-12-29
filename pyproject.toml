@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "commitquarry"
+version = "1.0.0"
+description = "Zero-dependency terminal CLI that mines Git history for hotspots, ownership, author rhythm and logical coupling."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "passlife02" }]
+keywords = ["git", "cli", "static-analysis", "code-review", "repository-mining"]
+classifiers = [
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Software Development :: Quality Assurance",
+  "Topic :: Software Development :: Version Control :: Git",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/passlife02/commitquarry"
+Repository = "https://github.com/passlife02/commitquarry"
+Issues = "https://github.com/passlife02/commitquarry/issues"
+
+[project.scripts]
+commitquarry = "commitquarry.cli:main"
+
+[tool.setuptools]
+packages = ["commitquarry"]
